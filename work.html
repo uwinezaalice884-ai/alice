@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CPEC Saint Babeth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<header>
+ <marquee><h1>welcome to CPEC Saint Babeth</h1></marquee>
+ <img src="Logo CPEC (2).png"display="block" width="180px"heigt="280px">
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#departments">Departments</a></li>
+            <li><a href="#workshops">Workshops</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home -->
+<section id="home">
+    <img src="lab.jpg.jpg"alt="lab image"display="block"width="500px"heigt="700px" >
+    <h2>Welcome to CPEC Saint Babeth</h2>
+    <p>Providing quality education in general and technical studies.</p>
+    <button onclick="applyNow()">Apply Now</button>
+</section>
+
+<!-- Departments -->
+<section id="departments">
+    <h2>Departments</h2>
+    <p>Ordinary Level: S1, S2, S3</p>
+    <p>Technical Programs:</p>
+    <ul>
+        <li>Software Development (L3, L4, L5)</li>
+        <li>Multimedia Production (L3, L4, L5)</li>
+    </ul>
+</section>
+
+<!-- Workshops -->
+<section id="workshops">
+    <h2>Workshops</h2>
+    <p>We provide practical training through:</p>
+    <ul>
+        <li>SWD Workshop (Software Development)</li>
+        <li>MMP Workshop (Multimedia Production)</li>
+    </ul>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>CPEC Saint Babeth is a private school in Kigali offering quality education in both general and technical fields.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name"><br>
+        <input type="email" id="email" placeholder="Your Email"><br>
+        <textarea id="message" placeholder="Your Message"></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
